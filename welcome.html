@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome</title>
+  <style>
+    #msg
+    {
+        font-size: 100px;
+        justify-content: center;
+        text-align: center;
+        
+        background-size: cover;
+        animation: lighting 2.5s infinite;
+    }
+   @keyframes lightning {
+      0%, 20%, 40%, 60%, 80%, 100% {
+        color: white;
+        text-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff;
+      }
+      10%, 30%, 50%, 70%, 90% {
+        color: yellow;
+        text-shadow: 0 0 40px #ffff00, 0 0 80px #ffea00;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 id="msg" aria-setsize="100px"></h1>
+
+  <script>
+    // Get saved message and show it
+    document.getElementById("msg").innerHTML = localStorage.getItem("msg");
+  </script>
+</body>
+</html>

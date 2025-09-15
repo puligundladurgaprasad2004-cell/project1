@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love</title>
+    <link rel="stylesheet" href="Style.css">
+    
+</head>
+<body>
+    <!--<img src="C:\Users\HP\Pictures\Bindu.jpg" alt="girl" height="900" width="600">-->
+    <div class="Loginpage">
+        <form id="loginForm">
+            <h1>PROPOSAL</h1>
+            <label for="name" style="font-size: 50px;"><b>Name:</b></label><br>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="password" style="font-size: 30px;"><b>Password</b></label><br>
+            <input type="password" id="password" name="password"><br><br>
+            <input type="submit" value="Login">
+        </form>
+        <p id="msg">Please fill these details</p>
+    </div>
+    <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      let name = document.getElementById("name").value;
+      let password = document.getElementById("password").value;
+
+      if (name === "Bindu" && password === "love") {
+          localStorage.setItem("msg", "I LOVE YOU &#128151");
+      } else {
+          localStorage.setItem("msg", "❌ Wrong Name or Password!");
+      }
+
+      // Go to message page
+      window.location.href = "welcome.html";
+    });
+  </script>
+    
+</body>
+</html>
